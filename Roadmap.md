@@ -14,3 +14,8 @@ A short overview of the roadmap from 0.5.0 to 1.0.0.
 * Rewrite of playlist format & internals.
 * Google Calendar integration with playlist.
 
+## v0.7.0
+
+* Focus on improved ops. Status page gains complex functionality like:
+** Restarting the server process.
+** Restarting clients (via ansible).
